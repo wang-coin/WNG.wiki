@@ -101,10 +101,10 @@ block, which account earns the right to generate a block, and which block
 is taken to be the authoritative one in times of conflict: base target value,
 target value and cumulative difficulty.
 
-This value is: T = Tb × S × Be
-where:
+This value is: T = Tb × S × Be<br>
+where:<br>
 
-• T is the new target value.
-• Tb is the base target value.
-• S is the time since the last block, in seconds.
-• Be is the effective balance of the account.
+• T is the new target value.<br>
+• Tb is the base target value.<br>
+• S is the time since the last block, in seconds.<br>
+• Be is the effective balance of the account.<br>
