@@ -234,7 +234,7 @@ Blockchain is an irrefutably resourceful invention which is practically
 bringing about a revolution in the global business market. Its evolution
 has brought with it a greater good, not only for businesses but for its beneficiaries
 as well.
-<br>
+<br><br>
 To start with, Blockchain technology serves as a platform that allows the
 transit of digital information without the risk of being copied. It has, in
 a way, laid the foundation of a strong backbone of a new kind of internet
@@ -243,17 +243,17 @@ about the functions of its algorithms, the hash functions, and digital
 signature property, today, the technology buffs are finding other potential
 uses of this immaculate invention which could pave the way to the onset
 of an entirely new business dealing process in the world.
-<br>
+<br><br>
 Blockchain, to define in all respects, is a kind of algorithm and data distribution
 structure for the management of electronic cash without the intervention
 of any centralized administration, programmed to record all the
 financial transactions as well as everything that holds value
-<br>
+<br><br>
 Veterans of the industry claim that blockchain lives in a state of consciousness.
 It practically checks on itself every now and then. It’s similar to a
 self-auditing technology where its network reconciles every transaction,
 known as a block, which happens aboard at regular intervals.
-<br>
+<br><br>
 This gives birth to two major properties of blockchain - it’s highly transparent,
 and at the same time, it cannot be corrupted. Each and every
 transaction that takes place on this server is embedded within the network,
@@ -261,22 +261,163 @@ hence, making the entire thing very much visible all the time to the
 public. Furthermore, to edit or omit information on blockchain asks for a
 humongous amount of efforts and a strong computing power. Amid this,
 frauds can be easily identified. Hence, it’s termed incorruptible.
-<br>
+<br><br>
 Blockchain technology is becoming increasingly mainstream and overtaking
 most of the markets. It is vital that we take advantage of this technology
 to improve our lives and transform the society.
-<br>
+<br><br>
 WNG brings blockchain technology into our everyday lives. The team
 WNG behind has been building real-world applications.
-<br>
+<br><br>
 WNG is fully compatible with traditional blockchains such as Bitcoin and
 Ethereum and also with all other third party blockchain networks connected
 to the real world. WNG blends the crypto-world and the real world
 to open and inspire new business possibilities and connectivity
-<br>
+<br><br>
 We aim to connect many different businesses and eliminate the need of
 having many different accounts and payment requirements. This will enable
 you to make payments with ease without having to rely on traditional,
 slow and expensive methods of payments.
 
-7. MARKETING AND FUNDRAISING
+7. MARKETING AND FUNDRAISING<br>
+WNG Fundraiser will happen in 2018. Pre-fundraiser phase (with bonus
+payouts) has already begun. All unsold WNG tokens will be burned with
+the completion of the fundraiser and no additional tokens will ever be issued
+again. Further, and in order to reassure our early participants, if by
+the end of the fundraiser we did not manage to sell this threshold amount
+of WNG tokens, all participants will be fully refunded.
+<br>
+WNG is on a mission to make diversified cryptocurrency participation
+available to everyone without distinction and there is only a limited supply
+of WNGs remaining to be sold at discounted values in our pre-Fundraiser.
+
+Avail WMH tokens at highly discounted rates now!<br><br>
+
+Our Mission includes:<br>
+
+• Rejuvenate MLM base of 400,000 members.<br>
+• Establish Value for WNG<br>
+• Establish true use of utility coin on platform<br>
+• Establish as a true medium of exchange in & out of network<br>
+
+Mode of Execution:<br>
+
+1. MLM database<br>
+Establish & Identify MLM Base & Distribute a set amount of coins per
+member. This will create an immediate WNG community
+<br>
+2. Social Media<br>
+Establish FaceBook, Twitter & Telegram page for communication purposes.
+<br>
+3. Get Listed on Several Exchange Platforms<br>
+WNG will get listed on exchange platforms to aid supply and members can
+trade and HODL their tokens. This will establish the value of the WNG
+token.
+<br>
+4. Introduce pineappleonline.com to MLM base<br>
+We will work actively towards ensuring all products are listed in WNG
+coin.
+<br>
+5. Spread the User Base outside the Ecommerce ecosystem.<br>
+We will Introduce user base to outside E-Commerce vendors, Branding
+Companies. Example overstock.com link to pineappleonline.com this is a
+no brainer issue for outside companies to participate in. This will also convince
+outside companies & networks to be introduced to and use WNG
+coin.
+<br>
+6. Referral and Reward System.<br>
+WNG will establish a referral reward system for WNG participation &
+purchases. Users who hold, spend token in the system, refer to family and
+friends will be rewarded.
+<br>
+Our Discount and Referral Package includes:<br>
+a. Purchase 1 WNG get .25 WNG & 5 bonus<br>
+b. Refer member get .25 WNG bonus<br>
+c. Member referral participation plan<br>
+d. Build the 400,000 to over 1 million quickly<br>
+
+8. PROOF OF STAKE VS PROOF OF WORK<br>
+Proof of stake is a consensus mechanism for digital currencies that serves
+an alternative to proof of work used in the Bitcoin ecosystem. The significant
+advantages of proof of stake systems are the absence of costly computations
+and hence a lower entry barrier for block generation rewards.
+Unlike the proof-of-Work, where the algorithm rewards miners who solve
+mathematical problems with the goal of validating transactions and creating
+new blocks, with the proof of stake, the creator of a new block is chosen
+in a deterministic way, depending on its wealth, also defined as stake.
+<br>
+• Delegated Proof of Stake
+<br>
+Delegated proof of stake (DPoS) is a generic term describing an evolution
+of the basic PoS consensus protocols. In these protocols, blocks are
+minted by a predetermined set of users of the system (delegates), who are
+rewarded for their duty and are punished for malicious behavior (such as
+participation in double-spending attacks). In DPoS algorithms, delegates
+participate in two separate processes:
+<br>
+1. Building a block of transactions<br>
+2. Verifying the validity of the generated block by digitally signing it.
+<br>
+While a block is created by a single user, to be considered valid, it typically
+needs to be signed by more than one delegate.
+<br>
+The list of users eligible for signing blocks is changed periodically using
+certain rules. In some DPoS versions, a delegate needs to show commitment
+by depositing his funds into a time-locked security account (which
+is confiscated in case of malicious behavior); this version of DPoS is often
+referred to as deposit-based proof of stake.
+<br>
+Delegated proof of stake does not use the conditions of the second process.
+Stake is factored into DPoS with one of the following methods:
+<br>
+• Delegates may be elected based on their stake in the system<br>
+• Delegates may receive votes from all users of the system with voting
+power depending on a voter’s stake.<br>
+• Delegates’ votes on valid blocks may have power proportional to the
+size of their security deposit.<br>
+
+Overall, delegated proof of stake is less standardized than basic PoS.<br>
+<br>
+• PROOF OF WORK<br>
+Proof of work is a requirement to define an expensive computer calculation,
+also called mining, that needs to be performed in order to create a
+new group of trustless transactions (the so-called block) on a distributed
+ledger called blockchain.
+<br>
+A cryptocurrency system such as Bitcoin possesses state information
+enabling users to derive their balances. For Bitcoin, the system state is
+a collection of unspent transaction outputs (UTXOs), with each output
+cryptographically locked, requiring the user to provide a proof of ownership
+to spend a UTXO. Instead of explicitly storing the balance, Bitcoin
+and other digital currencies maintain a complete history of users’ transactions,
+which can be used to infer the current state and all past states of the
+system.
+<br><br>
+WHY PROOF OF STAKE?
+<br>
+In a distributed consensus-based on the proof of Work, miners need a lot
+of energy. One Bitcoin transaction required the same amount of electricity
+as powering 1.57 American households for one day (data from 2015).
+And these energy costs are paid with fiat currencies, leading to a constant
+downward pressure on the digital currency value.
+<br>
+In a recent research, experts argued that bitcoin transactions may consume
+as much electricity as Denmark by 2020.
+<br>
+The WNG community wants to exploit the proof of stake method for a
+more greener and cheaper distributed form of consensus.
+<br>
+Also, rewards for the creation of a new block are different: with Proof-of-
+Work, the miner may potentially own none of the digital currency he/she
+is mining. In Proof-of-Stake, forgers are always those who own the coins
+minted.
+<br>
+Thanks to a PoS system validators do not have to use their computing
+power because the only factors that influence their chances are the total
+number of their own coins and current complexity of the network.
+<br>
+PoS may provide the following benefits:<br>
+1. Energy savings<br>
+2. A safer network as attacks become more expensive: if a hacker
+would like to buy 51% of the total number of coins, the market reacts
+by fast price appreciation.
