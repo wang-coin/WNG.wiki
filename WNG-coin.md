@@ -94,3 +94,17 @@ account’s private key to the node API) has the ability to generate blocks,
 as long as at least one incoming transaction to the account has been confirmed
 1440 times. Any account that meets these criteria is referred to as
 an active account.
+
+3.5. Forging (Block Creation)<br>
+Three values are key to determining which account is eligible to generate a
+block, which account earns the right to generate a block, and which block
+is taken to be the authoritative one in times of conflict: base target value,
+target value and cumulative difficulty.
+
+This value is: T = Tb × S × Be
+where:
+
+• T is the new target value.
+• Tb is the base target value.
+• S is the time since the last block, in seconds.
+• Be is the effective balance of the account.
