@@ -151,3 +151,132 @@ _If someone guesses part of the plaintext, he can decode some part of_
 _subsequent messages between Alice and Bob if they use the same key pairs._
 _As a result, it’s advised to generate a new pair of private/public keys for each_
 _communication._
+
+4. CORE FEATURES<br>
+4.1 Wallet<br>
+WNG implements wallet as part of its design: all accounts are stored on
+the network, with private keys for each possible account address directly
+derived from each account’s passphrase using a combination of SHA256
+and Curve25519 operations.
+Account addresses are always prefaced by “WNG-”, making WNG account
+addresses easily distinguishable from address formats used by other
+cryptocurrencies.<br>
+The encoded account address associated with a secret passphrase is gener
+ated as follows:<br>
+
+1. The secret passphrase is hashed with SHA256 to derive the account’s
+private key.<br>
+
+2. The private key is encrypted with Curve25519 to derive the account’s
+public key.<br>
+
+3. The public key is hashed with SHA256 to derive the account ID.<br>
+
+4. The first 64 bits of the account ID are the visible account number.<br>
+
+4.2. Asset Exchange<br>
+WNG transactions are implemented on a fully-decentralized and automated
+asset exchange that operates on the WNG blockchain. WNG assets
+may be issued and tracked on the WNG ecosystem, supported by transactions
+and processing that allow for asset transfer, bid and ask order placement,
+and automatic order matching. WNG asset exchange allows:<br>
+
+• Asset transfer<br>
+• Ask order placement<br>
+• Bid order placement<br>
+• Ask order cancellation<br>
+• Bid order cancellation<br>
+
+4.3. Balance Leasing<br>
+Since the ability for an account to forge is based on the effective balance
+parameter, it is possible to “loan” forging power from one account to another
+without giving up control of the tokens associated with the account.
+Using a transaction of the “account control” type, an account owner may
+temporarily reduce an account’s effective balance to zero, adding it to the
+effective balance of another account. The targeted account’s forging power
+is increased until the end of a time period specified by the original account
+owner, after which the effective balance is returned to the original
+account.
+
+4.4. Transactions<br>
+Transactions are the only means WNG accounts have of altering their
+state or balance. Each transaction performs only one function, the record
+of which is permanently stored on the network once that transaction has
+been included in a block.
+
+5. MIDDLEWARE-ENABLED FEATURE<br>
+Some features of the WNG platform do not rest completely on its blockchain,
+instead using a middleware to store and process part of a feature
+date and logic before communicating it the relevant blockchain API endpoint.
+
+5.1. User Roles<br>
+The WNG platform differs from vanilla many ‘vanilla’ crypto platform by
+implementing a user role aspect. Accounts are encrypted and stored and
+flagged in the middleware. Flagged account can be given or denied access
+to a set one or several features of the WNG platform.
+
+5.2. Vouchers<br>
+Vouchers are strings of characters representing a given value in WNG.
+Each voucher can only be used once, and its validity can optionally be
+limited in time. Voucher creation can only be done by the WNG platform
+administrators. Issued vouchers can be redeemed by inputting their corresponding
+string of character via the WNG frontend.
+
+5.3 KYC<br>
+WNG platform administrators can require the upload of certain document
+verifying the identity of a user in order to give them access to certain
+features. Once uploaded by a user, these documents are encrypted then
+stored in the middleware. Only administrators have access to KYC documents.
+
+6. WHY BLOCKCHAIN<br>
+
+Blockchain is an irrefutably resourceful invention which is practically
+bringing about a revolution in the global business market. Its evolution
+has brought with it a greater good, not only for businesses but for its beneficiaries
+as well.
+<br>
+To start with, Blockchain technology serves as a platform that allows the
+transit of digital information without the risk of being copied. It has, in
+a way, laid the foundation of a strong backbone of a new kind of internet
+space. Originally designed to deal with Bitcoin - trying to explain the layman
+about the functions of its algorithms, the hash functions, and digital
+signature property, today, the technology buffs are finding other potential
+uses of this immaculate invention which could pave the way to the onset
+of an entirely new business dealing process in the world.
+<br>
+Blockchain, to define in all respects, is a kind of algorithm and data distribution
+structure for the management of electronic cash without the intervention
+of any centralized administration, programmed to record all the
+financial transactions as well as everything that holds value
+<br>
+Veterans of the industry claim that blockchain lives in a state of consciousness.
+It practically checks on itself every now and then. It’s similar to a
+self-auditing technology where its network reconciles every transaction,
+known as a block, which happens aboard at regular intervals.
+<br>
+This gives birth to two major properties of blockchain - it’s highly transparent,
+and at the same time, it cannot be corrupted. Each and every
+transaction that takes place on this server is embedded within the network,
+hence, making the entire thing very much visible all the time to the
+public. Furthermore, to edit or omit information on blockchain asks for a
+humongous amount of efforts and a strong computing power. Amid this,
+frauds can be easily identified. Hence, it’s termed incorruptible.
+<br>
+Blockchain technology is becoming increasingly mainstream and overtaking
+most of the markets. It is vital that we take advantage of this technology
+to improve our lives and transform the society.
+<br>
+WNG brings blockchain technology into our everyday lives. The team
+WNG behind has been building real-world applications.
+<br>
+WNG is fully compatible with traditional blockchains such as Bitcoin and
+Ethereum and also with all other third party blockchain networks connected
+to the real world. WNG blends the crypto-world and the real world
+to open and inspire new business possibilities and connectivity
+<br>
+We aim to connect many different businesses and eliminate the need of
+having many different accounts and payment requirements. This will enable
+you to make payments with ease without having to rely on traditional,
+slow and expensive methods of payments.
+
+7. MARKETING AND FUNDRAISING
