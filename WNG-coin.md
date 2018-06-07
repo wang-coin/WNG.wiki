@@ -334,9 +334,9 @@ Our Discount and Referral Package includes:<br>
 a. Purchase 1 WNG get .25 WNG & 5 bonus<br>
 b. Refer member get .25 WNG bonus<br>
 c. Member referral participation plan<br>
-d. Build the 400,000 to over 1 million quickly<br>
+d. Build the 400,000 to over 1 million quickly<br><br>
 
-8. PROOF OF STAKE VS PROOF OF WORK<br>
+8. PROOF OF STAKE VS PROOF OF WORK<br><br>
 Proof of stake is a consensus mechanism for digital currencies that serves
 an alternative to proof of work used in the Bitcoin ecosystem. The significant
 advantages of proof of stake systems are the absence of costly computations
@@ -345,7 +345,7 @@ Unlike the proof-of-Work, where the algorithm rewards miners who solve
 mathematical problems with the goal of validating transactions and creating
 new blocks, with the proof of stake, the creator of a new block is chosen
 in a deterministic way, depending on its wealth, also defined as stake.
-<br>
+<br><br>
 • Delegated Proof of Stake
 <br>
 Delegated proof of stake (DPoS) is a generic term describing an evolution
@@ -377,13 +377,13 @@ power depending on a voter’s stake.<br>
 size of their security deposit.<br>
 
 Overall, delegated proof of stake is less standardized than basic PoS.<br>
-<br>
+<br><br>
 • PROOF OF WORK<br>
 Proof of work is a requirement to define an expensive computer calculation,
 also called mining, that needs to be performed in order to create a
 new group of trustless transactions (the so-called block) on a distributed
 ledger called blockchain.
-<br>
+<br><br>
 A cryptocurrency system such as Bitcoin possesses state information
 enabling users to derive their balances. For Bitcoin, the system state is
 a collection of unspent transaction outputs (UTXOs), with each output
@@ -392,32 +392,43 @@ to spend a UTXO. Instead of explicitly storing the balance, Bitcoin
 and other digital currencies maintain a complete history of users’ transactions,
 which can be used to infer the current state and all past states of the
 system.
-<br><br>
+<br><br><br>
 WHY PROOF OF STAKE?
-<br>
+<br><br>
 In a distributed consensus-based on the proof of Work, miners need a lot
 of energy. One Bitcoin transaction required the same amount of electricity
 as powering 1.57 American households for one day (data from 2015).
 And these energy costs are paid with fiat currencies, leading to a constant
 downward pressure on the digital currency value.
-<br>
+<br><br>
 In a recent research, experts argued that bitcoin transactions may consume
 as much electricity as Denmark by 2020.
-<br>
+<br><br>
 The WNG community wants to exploit the proof of stake method for a
 more greener and cheaper distributed form of consensus.
-<br>
+<br><br>
 Also, rewards for the creation of a new block are different: with Proof-of-
 Work, the miner may potentially own none of the digital currency he/she
 is mining. In Proof-of-Stake, forgers are always those who own the coins
 minted.
-<br>
+<br><br>
 Thanks to a PoS system validators do not have to use their computing
 power because the only factors that influence their chances are the total
 number of their own coins and current complexity of the network.
-<br>
+<br><br>
 PoS may provide the following benefits:<br>
 1. Energy savings<br>
 2. A safer network as attacks become more expensive: if a hacker
 would like to buy 51% of the total number of coins, the market reacts
 by fast price appreciation.
+<br><br>
+9. TOKEN ALLOCATION<br><br>
+Our international team has many experts from many different countries
+providing us the edge over other companies needed to deliver an outstanding
+and technologically advanced product.<br><br>
+
+* Reserve 15%<br>
+* Legal Expenses and Miscellaneous 10%<br>
+* Operation Expenses 11%<br>
+* Marketing 9%<br>
+* Software and Business Development 55%<br>
