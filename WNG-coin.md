@@ -75,3 +75,22 @@ WNG 10 million to each of the following:<br>
 • Forger 5: WNG-P2PP-H3LQ-GPFD-24B32<br>
 • Forger 6: WNG-K2Y6-4F7L-3C32-2AZC2<br>
 • Forger 7: WNG-3B53-PCRH-NQLJ-2PQN3<br>
+
+3.3. Network Nodes<br>
+Any user can access the WNG network, but only devices contributing to
+the network by running the WNG software are considered as nodes. These
+nodes all have the ability to process and broadcast transaction and block
+information. Blocks get validated when received by other nodes, following
+a cross-checking system for each of their properties. A node producing
+invalid blocks will be blacklisted to prevent propagation of invalid data.
+
+3.4. Blocks<br>
+The ledger of WNG transactions is built and stored in a blockchain: a
+ledger that provides a permanent record of transactions that have taken
+place, and also establishes the order in which transactions have occurred.
+A copy of the blockchain is kept on every node in the WNG network, and
+every account that is unlocked for forging on a node (by supplying that
+account’s private key to the node API) has the ability to generate blocks,
+as long as at least one incoming transaction to the account has been confirmed
+1440 times. Any account that meets these criteria is referred to as
+an active account.
