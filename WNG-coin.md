@@ -108,3 +108,46 @@ where:<br>
 • Tb is the base target value.<br>
 • S is the time since the last block, in seconds.<br>
 • Be is the effective balance of the account.<br>
+
+3.6. Cumulative Difficulty<br>
+The cumulative difficulty value is derived from the base target value, using
+the formula:<br>
+Dcb = Dpb + 264 Tb<br>
+where:<br>
+
+• Dcb is the difficulty of the current block<br>
+• Dpb is the difficulty of the previous block<br>
+• Tb is the base target value for the current block<br>
+
+3.7. Encryption<br>
+Key exchange in WNG is based on the Curve25519 algorithm, which generates
+a shared secret key using a fast, efficient, high-security elliptic-curve
+Diffie- Hellman function.<br>
+• Encryption Algorithm<br>
+When Alice sends an encrypted plaintext to Bob, she:<br>
+1. Calculates a shared secret:<br>
+• shared_secret = Curve25519(Alice_private_key, Bob_public_key)<br>
+2. Calculates N seeds:<br>
+• seedn = SHA256(seedn-1), where seed0 = SHA256(shared_secret)<br>
+3. Calculates N keys:<br>
+• keyn = SHA256(Inv(seedn)), where Inv(X) is the inversion of all
+bits of X<br>
+4. Encrypts the plaintext:<br>
+• ciphertext[n] = plaintext[n] XOR keyn<br><br>
+
+Upon receipt Bob decrypts the ciphertext:<br>
+1. Calculates a shared secret:<br>
+• shared_secret = Curve25519(Bob_private_key, Alice_public_key)<br>
+2. Calculates N seeds (this is identical to Alice’s step):<br>
+• seedn = SHA256(seedn-1), where seed0 = SHA256(shared_secret)<br>
+3. Calculates N keys (this is identical to Alice’s step):<br>
+• keyn = SHA256(Inv(seedn)), where Inv(X) is the inversion of all
+bits of X<br>
+4. Decrypts the ciphertext:<br>
+• plaintext[n] = ciphertext[n] XOR keyn<br>
+
+**_Note:_**
+_If someone guesses part of the plaintext, he can decode some part of_
+_subsequent messages between Alice and Bob if they use the same key pairs._
+_As a result, it’s advised to generate a new pair of private/public keys for each_
+_communication._
