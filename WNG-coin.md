@@ -27,19 +27,19 @@ which in turn means POS coins should be better store of value than their
 POW competitors.
 The future is proof of stake, the future is WNG.
 
-3. CORE CONCEPTS
+3. CORE CONCEPTS<br>
 3.1. Proof of Stake Model
 WNG uses a model where each coin in an account adds to the chance that
 account will earn the right to generate a block and collect the resulting
 reward. This reward is the sum of the transaction fees located within the
 block. As transaction fees are paid upfront by users, this system does not
-generate any new coin.
+generate any new coin.<br>
 Next blocks are generated in function of verifiable, unique and nearly unpredictable
 data from previous blocks, which makes the blockchain traceable
-up to its very first (genesis) block.
+up to its very first (genesis) block.<br>
 Block generation time is targeted at 60 seconds, but variations in probabilities
 have resulted in an average block generation time of 80 seconds,
-with occasion-ally very long block intervals.
+with occasion-ally very long block intervals.<br>
 The security of the blockchain is always of concern in Proof of Stake systems.
 The following basic principles apply to WNG’s Proof of Stake
 algorithm:<br>
