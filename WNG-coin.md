@@ -26,3 +26,35 @@ flow producing asset — thus generating stability and dampening volatility,
 which in turn means POS coins should be better store of value than their
 POW competitors.
 The future is proof of stake, the future is WNG.
+
+3. CORE CONCEPTS
+3.1. Proof of Stake Model
+WNG uses a model where each coin in an account adds to the chance that
+account will earn the right to generate a block and collect the resulting
+reward. This reward is the sum of the transaction fees located within the
+block. As transaction fees are paid upfront by users, this system does not
+generate any new coin.
+Next blocks are generated in function of verifiable, unique and nearly unpredictable
+data from previous blocks, which makes the blockchain traceable
+up to its very first (genesis) block.
+Block generation time is targeted at 60 seconds, but variations in probabilities
+have resulted in an average block generation time of 80 seconds,
+with occasion-ally very long block intervals.
+The security of the blockchain is always of concern in Proof of Stake systems.
+The following basic principles apply to WNG’s Proof of Stake
+algorithm:<br>
+• Coins must remain stationary in an account in order to be taken
+in account by the block generation system. This is done to prevent
+users moving coins from account to account to manipulate their
+chances of being eligible for block generation.<br>
+• A cumulative difficulty value is stored as a parameter in each block,
+and each following block derives its new “difficulty” from the previous
+block’s value. In case of ambiguity, the network achieves consensus
+by selecting the block or chain fragment with the highest
+cumulative difficulty.<br>
+• Blockchain reorganization can only happen 720 blocks behind current
+height (current total amount of blocks), this in order to prevent
+an attacker from creating a new blockchain starting from the
+genesis block.<br>
+• Transactions are considered safe once they are encoded into a block
+that is 10 blocks behind current block height.<br>
