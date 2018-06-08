@@ -12,7 +12,7 @@ User(s):	**International**
 Inflation:             **This is proof-of-stake system.** 
 <br><br>
 
-In a Proof-of-Stake system, the coin holders get paid transaction fees for
+In a **Proof-of-Stake system**, the coin holders get paid transaction fees for
 validating transactions. Therefore, Proof-of-Stake creates a clear and unambiguous
 economic incentive to hold coins for the long term. The price
 of the coin can be analyzed based on the expected future cash flows, which
@@ -29,7 +29,7 @@ POW competitors.
 The future is proof of stake, the future is WNG.
 
 <br>
-Coins<br>
+**COINS**<br>
 The total supply of WNG is 1 billion coins, divisible to eight decimal places.
 All coins were issued with the creation of the genesis block (the first
 block in the Next blockchain), leaving the genesis account with an initial
@@ -46,7 +46,7 @@ WNG 10 million to each of the following:<br>
 • Forger 6: WNG-K2Y6-4F7L-3C32-2AZC2<br>
 • Forger 7: WNG-3B53-PCRH-NQLJ-2PQN3<br>
 <br><br>
-Asset Exchange<br>
+**ASSET EXCHANGE**<br>
 WNG transactions are implemented on a fully-decentralized and automated
 asset exchange that operates on the WNG blockchain. WNG assets
 may be issued and tracked on the WNG ecosystem, supported by transactions
@@ -59,7 +59,7 @@ and automatic order matching. WNG asset exchange allows:<br>
 • Bid order cancellation<br>
 
 <br><br>
-WHY PROOF OF STAKE?
+**WHY PROOF OF STAKE?**<br>
 In a distributed consensus-based on the proof of Work, miners need a lot
 of energy. One Bitcoin transaction required the same amount of electricity
 as powering 1.57 American households for one day (data from 2015).
