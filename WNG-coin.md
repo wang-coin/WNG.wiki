@@ -28,7 +28,7 @@ which in turn means POS coins should be better store of value than their
 POW competitors.
 The future is proof of stake, the future is WNG.
 
-<br><br>
+<br>
 
 * Reserve 15%<br>
 * Legal Expenses and Miscellaneous 10%<br>
