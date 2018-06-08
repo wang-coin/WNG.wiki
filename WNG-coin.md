@@ -83,7 +83,7 @@ would like to buy 51% of the total number of coins, the market reacts
 by fast price appreciation.
 <br><br>
 
-Transaction Fees<br>
+**Transaction Fees**<br>
 Transaction fees are the primary mechanism through which WNG are recirculated
 back into the network. Every transaction requires a minimum
 fee of 0.01 WNG; currently, the only exception is the fee for issuing an
