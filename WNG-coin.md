@@ -154,20 +154,11 @@ and automatic order matching. WNG asset exchange allows:<br>
 • Ask order cancellation<br>
 • Bid order cancellation<br>
 
-4.3. Balance Leasing<br>
-
-4.4. Transactions<br>
 
 5. MIDDLEWARE-ENABLED FEATURE<br>
 Some features of the WNG platform do not rest completely on its blockchain,
 instead using a middleware to store and process part of a feature
 date and logic before communicating it the relevant blockchain API endpoint.
-
-5.1. User Roles<br>
-
-5.2. Vouchers<br>
-
-5.3 KYC<br>
 
 
 7. MARKETING AND FUNDRAISING<br>
@@ -178,25 +169,6 @@ Our Mission includes:<br>
 • Establish Value for WNG<br>
 • Establish true use of utility coin on platform<br>
 • Establish as a true medium of exchange in & out of network<br>
-
-Mode of Execution:<br>
-
-1. MLM database<br>
-
-<br>
-2. Social Media<br>
-
-<br>
-3. Get Listed on Several Exchange Platforms<br>
-
-<br>
-4. Introduce pineappleonline.com to MLM base<br>
-
-<br>
-5. Spread the User Base outside the Ecommerce ecosystem.<br>
-
-<br>
-6. Referral and Reward System.<br>
 
 <br>
 Our Discount and Referral Package includes:<br>
