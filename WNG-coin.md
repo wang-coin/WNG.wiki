@@ -93,25 +93,25 @@ awarded to the forging account as a reward.
 Until the size of all the transactions in a block exceeds the current 32 kilobyte
 block size limit, the minimum fee will be sufficient for all transactions
 to be included in blocks.
-<br>
+<br><br>
 In situations where the number of unconfirmed transactions exceeds the
 number that can be placed in a block, forging accounts will likely select
 transactions with the highest fees. This suggests that transaction processing
-may be prioritized by including a fee that is higher than the minimum.
+may be prioritized by including a fee that is higher than the minimum.<br><br>
 Transaction Confirmations All WNG transactions are considered unconfirmed
 until they are included in a valid network block. Newly-created
 blocks are distributed to the network by the node (and associated account)
 that creates them, and a transaction that is included in a block is considered
 as having received one confirmation. As subsequent blocks are added
 to the existing blockchain, each additional block adds one more confirmation
-to the number of confirmations for a transaction.
+to the number of confirmations for a transaction.<br><br>
 If a transaction is not included in a block before its deadline, it expires and
 is removed from the transaction pool. Transaction Deadlines Every transaction
 contains a deadline parameter, set to a number of minutes from
 the time the transaction is submitted to the network. The default deadline
 is 1440 minutes (24 hours). A transaction that has been broadcast to the
 network but has not been included in a block is referred to as an unconfirmed
-transaction.<br>
+transaction.<br><br>
 If a transaction has not been included in a block before the transaction
 deadline expires, the transaction is removed from the network. Transactions
 may be left unconfirmed because they are invalid or malformed, or
