@@ -32,7 +32,7 @@ would like to buy 51% of the total number of coins, the market reacts
 by fast price appreciation.
 <br><br>
 
-6. WHY BLOCKCHAIN<br>
+2. WHY BLOCKCHAIN<br>
 
 Blockchain is an irrefutably resourceful invention which is practically
 bringing about a revolution in the global business market. Its evolution
@@ -83,7 +83,7 @@ having many different accounts and payment requirements. This will enable
 you to make payments with ease without having to rely on traditional,
 slow and expensive methods of payments.
 
-3.2. Coins<br>
+3. Coins<br>
 The total supply of WNG is 1 billion coins, divisible to eight decimal places.
 All coins were issued with the creation of the genesis block (the first
 block in the Next blockchain), leaving the genesis account with an initial
@@ -100,7 +100,7 @@ WNG 10 million to each of the following:<br>
 • Forger 6: WNG-K2Y6-4F7L-3C32-2AZC2<br>
 • Forger 7: WNG-3B53-PCRH-NQLJ-2PQN3<br>
 
-3.3. Network Nodes<br>
+4. Network Nodes<br>
 Any user can access the WNG network, but only devices contributing to
 the network by running the WNG software are considered as nodes. These
 nodes all have the ability to process and broadcast transaction and block
@@ -108,7 +108,7 @@ information. Blocks get validated when received by other nodes, following
 a cross-checking system for each of their properties. A node producing
 invalid blocks will be blacklisted to prevent propagation of invalid data.
 
-3.4. Blocks<br>
+5. Blocks<br>
 The ledger of WNG transactions is built and stored in a blockchain: a
 ledger that provides a permanent record of transactions that have taken
 place, and also establishes the order in which transactions have occurred.
@@ -119,8 +119,8 @@ as long as at least one incoming transaction to the account has been confirmed
 1440 times. Any account that meets these criteria is referred to as
 an active account.
 
-4. CORE FEATURES<br>
-4.1 Wallet<br>
+6. CORE FEATURES<br>
+Wallet<br>
 WNG implements wallet as part of its design: all accounts are stored on
 the network, with private keys for each possible account address directly
 derived from each account’s passphrase using a combination of SHA256
@@ -141,7 +141,7 @@ public key.<br>
 
 4. The first 64 bits of the account ID are the visible account number.<br>
 
-4.2. Asset Exchange<br>
+7. Asset Exchange<br>
 WNG transactions are implemented on a fully-decentralized and automated
 asset exchange that operates on the WNG blockchain. WNG assets
 may be issued and tracked on the WNG ecosystem, supported by transactions
@@ -155,13 +155,13 @@ and automatic order matching. WNG asset exchange allows:<br>
 • Bid order cancellation<br>
 
 
-5. MIDDLEWARE-ENABLED FEATURE<br>
+8. MIDDLEWARE-ENABLED FEATURE<br>
 Some features of the WNG platform do not rest completely on its blockchain,
 instead using a middleware to store and process part of a feature
 date and logic before communicating it the relevant blockchain API endpoint.
 
 
-7. MARKETING AND FUNDRAISING<br>
+9. MARKETING AND FUNDRAISING<br>
 
 Our Mission includes:<br>
 
@@ -177,7 +177,7 @@ b. Refer member get .25 WNG bonus<br>
 c. Member referral participation plan<br>
 d. Build the 400,000 to over 1 million quickly<br><br>
 
-9. TOKEN ALLOCATION<br><br>
+10. TOKEN ALLOCATION<br><br>
 Our international team has many experts from many different countries
 providing us the edge over other companies needed to deliver an outstanding
 and technologically advanced product.<br><br>
