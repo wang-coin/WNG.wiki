@@ -27,8 +27,8 @@ flow producing asset — thus generating stability and dampening volatility,
 which in turn means POS coins should be better store of value than their
 POW competitors.
 The future is proof of stake, the future is WNG.
-
 <br>
+
 **COINS**<br>
 The total supply of WNG is 1 billion coins, divisible to eight decimal places.
 All coins were issued with the creation of the genesis block (the first
