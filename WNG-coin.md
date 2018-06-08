@@ -32,14 +32,6 @@ would like to buy 51% of the total number of coins, the market reacts
 by fast price appreciation.
 <br><br>
 
-1. ABSTRACT<br>
-Blockchain technologies have greatly evolved since the creation of bitcoin
-in 2009. Nonetheless, many solutions are still merely replicating existing
-blockchains without providing supplementary features to orient this
-technology towards a broader public. The WNG platform aims to make
-blockchain administration more granular, controlled, and offer an interface
-better suited to everyday use than its vanilla counterpart.
-
 6. WHY BLOCKCHAIN<br>
 
 Blockchain is an irrefutably resourceful invention which is practically
@@ -212,49 +204,6 @@ a. Purchase 1 WNG get .25 WNG & 5 bonus<br>
 b. Refer member get .25 WNG bonus<br>
 c. Member referral participation plan<br>
 d. Build the 400,000 to over 1 million quickly<br><br>
-
-8. PROOF OF STAKE VS PROOF OF WORK<br><br>
-Proof of stake is a consensus mechanism for digital currencies that serves
-an alternative to proof of work used in the Bitcoin ecosystem. The significant
-advantages of proof of stake systems are the absence of costly computations
-and hence a lower entry barrier for block generation rewards.
-Unlike the proof-of-Work, where the algorithm rewards miners who solve
-mathematical problems with the goal of validating transactions and creating
-new blocks, with the proof of stake, the creator of a new block is chosen
-in a deterministic way, depending on its wealth, also defined as stake.
-<br><br>
-• Delegated Proof of Stake
-<br>
-Delegated proof of stake (DPoS) is a generic term describing an evolution
-of the basic PoS consensus protocols. In these protocols, blocks are
-minted by a predetermined set of users of the system (delegates), who are
-rewarded for their duty and are punished for malicious behavior (such as
-participation in double-spending attacks). In DPoS algorithms, delegates
-participate in two separate processes:
-<br>
-1. Building a block of transactions<br>
-2. Verifying the validity of the generated block by digitally signing it.
-<br>
-While a block is created by a single user, to be considered valid, it typically
-needs to be signed by more than one delegate.
-<br>
-The list of users eligible for signing blocks is changed periodically using
-certain rules. In some DPoS versions, a delegate needs to show commitment
-by depositing his funds into a time-locked security account (which
-is confiscated in case of malicious behavior); this version of DPoS is often
-referred to as deposit-based proof of stake.
-<br>
-Delegated proof of stake does not use the conditions of the second process.
-Stake is factored into DPoS with one of the following methods:
-<br>
-• Delegates may be elected based on their stake in the system<br>
-• Delegates may receive votes from all users of the system with voting
-power depending on a voter’s stake.<br>
-• Delegates’ votes on valid blocks may have power proportional to the
-size of their security deposit.<br>
-
-Overall, delegated proof of stake is less standardized than basic PoS.<br>
-<br><br>
 
 9. TOKEN ALLOCATION<br><br>
 Our international team has many experts from many different countries
