@@ -2,6 +2,36 @@ Welcome to the **WNG coin** wiki!<br>
 
 **WNG coin Proof-of-stake system**
 
+WHY PROOF OF STAKE?
+<br><br>
+In a distributed consensus-based on the proof of Work, miners need a lot
+of energy. One Bitcoin transaction required the same amount of electricity
+as powering 1.57 American households for one day (data from 2015).
+And these energy costs are paid with fiat currencies, leading to a constant
+downward pressure on the digital currency value.
+<br><br>
+In a recent research, experts argued that bitcoin transactions may consume
+as much electricity as Denmark by 2020.
+<br><br>
+The WNG community wants to exploit the proof of stake method for a
+more greener and cheaper distributed form of consensus.
+<br><br>
+Also, rewards for the creation of a new block are different: with Proof-of-
+Work, the miner may potentially own none of the digital currency he/she
+is mining. In Proof-of-Stake, forgers are always those who own the coins
+minted.
+<br><br>
+Thanks to a PoS system validators do not have to use their computing
+power because the only factors that influence their chances are the total
+number of their own coins and current complexity of the network.
+<br><br>
+PoS may provide the following benefits:<br>
+1. Energy savings<br>
+2. A safer network as attacks become more expensive: if a hacker
+would like to buy 51% of the total number of coins, the market reacts
+by fast price appreciation.
+<br><br>
+
 1. ABSTRACT<br>
 Blockchain technologies have greatly evolved since the creation of bitcoin
 in 2009. Nonetheless, many solutions are still merely replicating existing
@@ -345,35 +375,7 @@ and other digital currencies maintain a complete history of users’ transaction
 which can be used to infer the current state and all past states of the
 system.
 <br><br><br>
-WHY PROOF OF STAKE?
-<br><br>
-In a distributed consensus-based on the proof of Work, miners need a lot
-of energy. One Bitcoin transaction required the same amount of electricity
-as powering 1.57 American households for one day (data from 2015).
-And these energy costs are paid with fiat currencies, leading to a constant
-downward pressure on the digital currency value.
-<br><br>
-In a recent research, experts argued that bitcoin transactions may consume
-as much electricity as Denmark by 2020.
-<br><br>
-The WNG community wants to exploit the proof of stake method for a
-more greener and cheaper distributed form of consensus.
-<br><br>
-Also, rewards for the creation of a new block are different: with Proof-of-
-Work, the miner may potentially own none of the digital currency he/she
-is mining. In Proof-of-Stake, forgers are always those who own the coins
-minted.
-<br><br>
-Thanks to a PoS system validators do not have to use their computing
-power because the only factors that influence their chances are the total
-number of their own coins and current complexity of the network.
-<br><br>
-PoS may provide the following benefits:<br>
-1. Energy savings<br>
-2. A safer network as attacks become more expensive: if a hacker
-would like to buy 51% of the total number of coins, the market reacts
-by fast price appreciation.
-<br><br>
+
 9. TOKEN ALLOCATION<br><br>
 Our international team has many experts from many different countries
 providing us the edge over other companies needed to deliver an outstanding
