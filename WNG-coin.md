@@ -29,7 +29,7 @@ POW competitors.
 The future is proof of stake, the future is WNG.
 
 <br>
-**COINS**<br>
+**COINS<br>**
 The total supply of WNG is 1 billion coins, divisible to eight decimal places.
 All coins were issued with the creation of the genesis block (the first
 block in the Next blockchain), leaving the genesis account with an initial
@@ -46,7 +46,7 @@ WNG 10 million to each of the following:<br>
 • Forger 6: WNG-K2Y6-4F7L-3C32-2AZC2<br>
 • Forger 7: WNG-3B53-PCRH-NQLJ-2PQN3<br>
 <br><br>
-**ASSET EXCHANGE**<br>
+**ASSET EXCHANGE<br>**
 WNG transactions are implemented on a fully-decentralized and automated
 asset exchange that operates on the WNG blockchain. WNG assets
 may be issued and tracked on the WNG ecosystem, supported by transactions
