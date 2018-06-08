@@ -188,21 +188,8 @@ and automatic order matching. WNG asset exchange allows:<br>
 • Bid order cancellation<br>
 
 4.3. Balance Leasing<br>
-Since the ability for an account to forge is based on the effective balance
-parameter, it is possible to “loan” forging power from one account to another
-without giving up control of the tokens associated with the account.
-Using a transaction of the “account control” type, an account owner may
-temporarily reduce an account’s effective balance to zero, adding it to the
-effective balance of another account. The targeted account’s forging power
-is increased until the end of a time period specified by the original account
-owner, after which the effective balance is returned to the original
-account.
 
 4.4. Transactions<br>
-Transactions are the only means WNG accounts have of altering their
-state or balance. Each transaction performs only one function, the record
-of which is permanently stored on the network once that transaction has
-been included in a block.
 
 5. MIDDLEWARE-ENABLED FEATURE<br>
 Some features of the WNG platform do not rest completely on its blockchain,
@@ -210,23 +197,10 @@ instead using a middleware to store and process part of a feature
 date and logic before communicating it the relevant blockchain API endpoint.
 
 5.1. User Roles<br>
-The WNG platform differs from vanilla many ‘vanilla’ crypto platform by
-implementing a user role aspect. Accounts are encrypted and stored and
-flagged in the middleware. Flagged account can be given or denied access
-to a set one or several features of the WNG platform.
 
 5.2. Vouchers<br>
-Vouchers are strings of characters representing a given value in WNG.
-Each voucher can only be used once, and its validity can optionally be
-limited in time. Voucher creation can only be done by the WNG platform
-administrators. Issued vouchers can be redeemed by inputting their corresponding
-string of character via the WNG frontend.
 
 5.3 KYC<br>
-WNG platform administrators can require the upload of certain document
-verifying the identity of a user in order to give them access to certain
-features. Once uploaded by a user, these documents are encrypted then
-stored in the middleware. Only administrators have access to KYC documents.
 
 6. WHY BLOCKCHAIN<br>
 
@@ -280,18 +254,6 @@ you to make payments with ease without having to rely on traditional,
 slow and expensive methods of payments.
 
 7. MARKETING AND FUNDRAISING<br>
-WNG Fundraiser will happen in 2018. Pre-fundraiser phase (with bonus
-payouts) has already begun. All unsold WNG tokens will be burned with
-the completion of the fundraiser and no additional tokens will ever be issued
-again. Further, and in order to reassure our early participants, if by
-the end of the fundraiser we did not manage to sell this threshold amount
-of WNG tokens, all participants will be fully refunded.
-<br>
-WNG is on a mission to make diversified cryptocurrency participation
-available to everyone without distinction and there is only a limited supply
-of WNGs remaining to be sold at discounted values in our pre-Fundraiser.
-
-Avail WMH tokens at highly discounted rates now!<br><br>
 
 Our Mission includes:<br>
 
@@ -303,32 +265,22 @@ Our Mission includes:<br>
 Mode of Execution:<br>
 
 1. MLM database<br>
-Establish & Identify MLM Base & Distribute a set amount of coins per
-member. This will create an immediate WNG community
+
 <br>
 2. Social Media<br>
-Establish FaceBook, Twitter & Telegram page for communication purposes.
+
 <br>
 3. Get Listed on Several Exchange Platforms<br>
-WNG will get listed on exchange platforms to aid supply and members can
-trade and HODL their tokens. This will establish the value of the WNG
-token.
+
 <br>
 4. Introduce pineappleonline.com to MLM base<br>
-We will work actively towards ensuring all products are listed in WNG
-coin.
+
 <br>
 5. Spread the User Base outside the Ecommerce ecosystem.<br>
-We will Introduce user base to outside E-Commerce vendors, Branding
-Companies. Example overstock.com link to pineappleonline.com this is a
-no brainer issue for outside companies to participate in. This will also convince
-outside companies & networks to be introduced to and use WNG
-coin.
+
 <br>
 6. Referral and Reward System.<br>
-WNG will establish a referral reward system for WNG participation &
-purchases. Users who hold, spend token in the system, refer to family and
-friends will be rewarded.
+
 <br>
 Our Discount and Referral Package includes:<br>
 a. Purchase 1 WNG get .25 WNG & 5 bonus<br>
