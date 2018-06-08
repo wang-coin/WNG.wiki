@@ -36,7 +36,7 @@ block in the Next blockchain), leaving the genesis account with an initial
 negative balance of 1 billion WNG. From the starting balance, coins were
 sent to the following account in order to start the forging process:<br>
 WNG 930 million to:<br>
-WNG-RGPB-HSM5-DYS2-22H54<br>
+WNG-RGPB-HSM5-DYS2-22H54<br><br>
 WNG 10 million to each of the following:<br>
 • Forger 1: WNG-U87V-TREX-XY48-2TAW2<br>
 • Forger 2: WNG-AC4R-C8NQ-CGGX-2BXR4<br>
