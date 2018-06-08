@@ -34,7 +34,7 @@ The total supply of WNG is 1 billion coins, divisible to eight decimal places.
 All coins were issued with the creation of the genesis block (the first
 block in the Next blockchain), leaving the genesis account with an initial
 negative balance of 1 billion WNG. From the starting balance, coins were
-sent to the following account in order to start the forging process:<br>
+sent to the following account in order to start the forging process:<br><br>
 WNG 930 million to:<br>
 WNG-RGPB-HSM5-DYS2-22H54<br><br>
 WNG 10 million to each of the following:<br>
