@@ -118,6 +118,7 @@ may be left unconfirmed because they are invalid or malformed, or
 because blocks are being filled will transactions that have offered to pay
 higher transaction fees.<br>
 
+**TOKEN ALLOCATION**
 * Reserve 15%<br>
 * Legal Expenses and Miscellaneous 10%<br>
 * Operation Expenses 11%<br>
