@@ -29,7 +29,7 @@ POW competitors.
 The future is proof of stake, the future is WNG.
 
 <br>
-**COINS<br>**
+**COINS**<br>
 The total supply of WNG is 1 billion coins, divisible to eight decimal places.
 All coins were issued with the creation of the genesis block (the first
 block in the Next blockchain), leaving the genesis account with an initial
