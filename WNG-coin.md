@@ -7,7 +7,7 @@ Plural:          **WNG, Wang-Coin**
 Nickname:	**Wang-Coin, WNG coin**
 <br><br>
 **Demographics**<br>
-Date of introduction:	**15 August 2009, 17:57:38 UTC**
+Date of introduction:	**15 August 2009, 17:57:38 UTC**<br><br>
 User(s):	**International**
 <br><br>
 **Valuation**<br>
