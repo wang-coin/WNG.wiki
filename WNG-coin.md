@@ -29,6 +29,59 @@ POW competitors.
 The future is proof of stake, the future is WNG.
 
 <br>
+Coins<br>
+The total supply of WNG is 1 billion coins, divisible to eight decimal places.
+All coins were issued with the creation of the genesis block (the first
+block in the Next blockchain), leaving the genesis account with an initial
+negative balance of 1 billion WNG. From the starting balance, coins were
+sent to the following account in order to start the forging process:<br>
+WNG 930 million to:<br>
+WNG-RGPB-HSM5-DYS2-22H54<br>
+WNG 10 million to each of the following:<br>
+• Forger 1: WNG-U87V-TREX-XY48-2TAW2<br>
+• Forger 2: WNG-AC4R-C8NQ-CGGX-2BXR4<br>
+• Forger 3: WNG-FBZU-79VM-DCPX-2GSQ3<br>
+• Forger 4: WNG-V4SG-JATG-DYJX-2UF62<br>
+• Forger 5: WNG-P2PP-H3LQ-GPFD-24B32<br>
+• Forger 6: WNG-K2Y6-4F7L-3C32-2AZC2<br>
+• Forger 7: WNG-3B53-PCRH-NQLJ-2PQN3<br>
+<br><br>
+Asset Exchange<br>
+WNG transactions are implemented on a fully-decentralized and automated
+asset exchange that operates on the WNG blockchain. WNG assets
+may be issued and tracked on the WNG ecosystem, supported by transactions
+and processing that allow for asset transfer, bid and ask order placement,
+and automatic order matching. WNG asset exchange allows:<br>
+• Asset transfer<br>
+• Ask order placement<br>
+• Bid order placement<br>
+• Ask order cancellation<br>
+• Bid order cancellation<br>
+
+<br><br>
+WHY PROOF OF STAKE?
+In a distributed consensus-based on the proof of Work, miners need a lot
+of energy. One Bitcoin transaction required the same amount of electricity
+as powering 1.57 American households for one day (data from 2015).
+And these energy costs are paid with fiat currencies, leading to a constant
+downward pressure on the digital currency value.
+In a recent research, experts argued that bitcoin transactions may consume
+as much electricity as Denmark by 2020.
+The WNG community wants to exploit the proof of stake method for a
+more greener and cheaper distributed form of consensus.
+Also, rewards for the creation of a new block are different: with Proof-of-
+Work, the miner may potentially own none of the digital currency he/she
+is mining. In Proof-of-Stake, forgers are always those who own the coins
+minted.
+Thanks to a PoS system validators do not have to use their computing
+power because the only factors that influence their chances are the total
+number of their own coins and current complexity of the network.
+PoS may provide the following benefits:
+1. Energy savings
+2. A safer network as attacks become more expensive: if a hacker
+would like to buy 51% of the total number of coins, the market reacts
+by fast price appreciation.
+<br><br>
 
 * Reserve 15%<br>
 * Legal Expenses and Miscellaneous 10%<br>
