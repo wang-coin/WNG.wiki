@@ -1,18 +1,18 @@
 Welcome to the **WNG coin** wiki!<br>
 
 **WNG coin Proof-of-stake system**
-
+<br><br>
 Plural:          **WNG, Wang-Coin**
-
+<br><br>
 Nickname:	**Wang-Coin, WNG coin**
-
+<br><br>
 **Demographics**<br>
-Date of introduction:	**15 August 2019, 17:57:38 UTC**
+Date of introduction:	**15 August 2009, 17:57:38 UTC**
 User(s):	**International**
-
+<br><br>
 **Valuation**<br>
 Inflation:             **This is proof-of-stake system.** 
-
+<br><br>
 
 
 
